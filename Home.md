@@ -3,7 +3,7 @@ Welcome to the infoskjerm wiki!
 JSON API
 http://www.linticket.no/json/Kvarteret/index.php3
 
-ta med<br>
+**ta med**<br>
 navn:<br>
 sted:<br>
 starttid:<br>
